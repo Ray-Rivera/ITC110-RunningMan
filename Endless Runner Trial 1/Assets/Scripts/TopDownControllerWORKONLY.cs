@@ -1,15 +1,18 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
-public class TopDownPlayerControllerWORKONLY : MonoBehaviour
+public class TopDownControllerWORKONLY : MonoBehaviour
 {
-    public float moveSpeed = 10.0f;
+    public float moveSpeed = 5f;
+    private Rigidbody2D rb;
 
-    public InputActionReference playerMove;
-
-    // Update is called once per frame
-    void Update()
+    void Start()
     {
-        transform.Translate(playerMove.action.ReadValue<Vector2>() * moveSpeed * Time.deltaTime);
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    void FixedUpdate()
+    {
+        // Sets horizontal velocity while keeping current vertical velocity (for jumping/falling)
+        rb.linearVelocity = new Vector2(moveSpeed, rb.linearVelocity.y);
     }
 }
