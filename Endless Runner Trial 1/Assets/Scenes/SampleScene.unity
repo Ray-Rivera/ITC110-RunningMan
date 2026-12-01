@@ -1065,6 +1065,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bc2dedea5e54524f8cb55cc92c2adb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  hitSound: {fileID: 8300000, guid: 871de722442f73b4c8c260a315c6dbdf, type: 3}
 --- !u!1 &1593863524
 GameObject:
   m_ObjectHideFlags: 0
