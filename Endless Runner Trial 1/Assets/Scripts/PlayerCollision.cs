@@ -3,24 +3,37 @@ using UnityEngine.SceneManagement;
 
 public class PlayerCollision : MonoBehaviour
 {
+    public AudioClip hitSound;
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(collision.transform.tag == "Obstacle")
+        if (collision.transform.tag == "Obstacle")
         {
+            // Play collision sound
+            if (hitSound != null)
+            {
+                GameObject soundObject = new GameObject("HitSound");
+                AudioSource audio = soundObject.AddComponent<AudioSource>();
+
+                audio.clip = hitSound;
+                audio.Play();
+
+                DontDestroyOnLoad(soundObject);
+                Destroy(soundObject, hitSound.length);
+            }
+
             Destroy(gameObject);
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
-        
+
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+
     }
 }
