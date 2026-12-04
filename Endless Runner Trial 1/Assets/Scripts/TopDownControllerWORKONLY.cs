@@ -13,7 +13,7 @@ public class TopDownControllerWORKONLY : MonoBehaviour
     [SerializeField] private Transform feetpos;
     [SerializeField] private float groundDistance = 0.25f;
     [SerializeField] private float jumpTime = 0.3f;
-    [SerializeField] private float runSpeed = 2f;
+    [SerializeField] private float runSpeed = 5f;
 
 
     [SerializeField] private float crouchHeight = 0.5f;
