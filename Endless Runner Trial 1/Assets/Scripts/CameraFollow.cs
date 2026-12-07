@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
-    [SerializeField] private Vector3 offset;
+    [SerializeField] public Vector3 offset = new Vector3(3f, 0, -10f);
     [SerializeField] private float damping;
     public Transform target;
     private Vector3 velocity = Vector3.zero;
