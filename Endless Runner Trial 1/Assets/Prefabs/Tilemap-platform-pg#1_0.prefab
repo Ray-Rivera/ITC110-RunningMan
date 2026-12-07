@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6450238868183695401}
   - component: {fileID: 5241783884380646173}
   - component: {fileID: 4265009512684690702}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Tilemap-platform-pg#1_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -14,6 +14,8 @@ public class TopDownControllerWORKONLY : MonoBehaviour
     [SerializeField] private float groundDistance = 0.25f;
     [SerializeField] private float jumpTime = 0.3f;
     [SerializeField] private float runSpeed = 5f;
+    public float timeAlive;
+    public float acceleration = .05f;
 
 
     [SerializeField] private float crouchHeight = 0.5f;
@@ -21,8 +23,20 @@ public class TopDownControllerWORKONLY : MonoBehaviour
     private bool isGrounded = false;
     private bool isJumping = false;
     private float jumpTimer;
+
+    void Start()
+    {
+        timeAlive = 1f;
+    }
     void Update()
     {
+        timeAlive += Time.deltaTime;
+        if (runSpeed < 25 && timeAlive > 11)
+        {
+            runSpeed += acceleration * Time.deltaTime;
+            runSpeed = Mathf.Min(runSpeed, 25);
+        }
+
         isGrounded = Physics2D.OverlapCircle(feetpos.position, groundDistance, groundLayer);
 
         if (isGrounded && Input.GetButtonDown("Jump"))
@@ -70,6 +84,17 @@ public class TopDownControllerWORKONLY : MonoBehaviour
     void FixedUpdate()
     {
         rb.linearVelocity = new Vector2(runSpeed, rb.linearVelocityY);
+    }
+
+    float difficultyinc()
+    {
+        float difficultySpeed = .5f;
+        while (difficultySpeed < .8f)
+        {
+            difficultySpeed = Mathf.Pow(timeAlive, .00003f);
+        }
+
+        return difficultySpeed;
     }
 
 

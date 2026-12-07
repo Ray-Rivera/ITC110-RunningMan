@@ -43,8 +43,8 @@ GameObject:
   - component: {fileID: 4211094583316229366}
   - component: {fileID: 4796610123832785901}
   - component: {fileID: 4743949673861461192}
-  - component: {fileID: 4853178798786492658}
   - component: {fileID: 1383712754060851249}
+  - component: {fileID: 3122199786678526469}
   m_Layer: 6
   m_Name: Player 1
   m_TagString: Player
@@ -153,7 +153,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 5
+  m_Constraints: 4
 --- !u!61 &4743949673861461192
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -200,29 +200,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &4853178798786492658
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9126469441766304095}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56028f50e27266d4fabcf01d8aaa3989, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  scoreCounterReference: {fileID: 0}
-  rb: {fileID: 4796610123832785901}
-  GFX: {fileID: 5448061645018943486}
-  jumpForce: 10
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 256
-  feetpos: {fileID: 6111653596725196491}
-  groundDistance: 0.25
-  jumpTime: 0.3
-  crouchHeight: 0.5
 --- !u!114 &1383712754060851249
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -235,3 +212,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bc2dedea5e54524f8cb55cc92c2adb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  hitSound: {fileID: 0}
+--- !u!114 &3122199786678526469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9126469441766304095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35abc13d15ec1894181797a8f03e0d45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TopDownControllerWORKONLY
+  scoreCounterReference: {fileID: 0}
+  rb: {fileID: 4796610123832785901}
+  GFX: {fileID: 5448061645018943486}
+  jumpForce: 10
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  feetpos: {fileID: 6111653596725196491}
+  groundDistance: 0.25
+  jumpTime: 0.3
+  runSpeed: 4
+  crouchHeight: 0.5
