@@ -881,6 +881,7 @@ MonoBehaviour:
   - {fileID: 7313998418107898786, guid: b76bbcd0a5879e842bce3f390e0b4bd7, type: 3}
   - {fileID: 2337778123953796890, guid: a412410160763994297acde091fa805c, type: 3}
   - {fileID: 4814752003493301048, guid: 18c8071405baf4343935b43b495741d8, type: 3}
+  - {fileID: 3196917852793547277, guid: 900c3736a4d14ed4eb821e974725d4f8, type: 3}
   player: {fileID: 1019901715}
 --- !u!4 &2073082398
 Transform:
