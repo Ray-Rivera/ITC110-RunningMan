@@ -29,11 +29,9 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 8130019851026283763}
   - {fileID: 5081503238104637064}
   - {fileID: 4550241869027369638}
   - {fileID: 5659027601094370448}
-  - {fileID: 6968900775913674802}
   m_Father: {fileID: 7997540744321648600}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3319232427416473576
@@ -149,7 +147,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 6995218484752234081, guid: 85d7f43cb77ed594a9fc8bf597e8f743, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -424,132 +422,4 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
   m_PrefabInstance: {fileID: 5604413859147875433}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &7203654379232180427
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 5264580969144968116}
-    m_Modifications:
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 9.72114
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.1434101
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5506928462584614070, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_Name
-      value: Tilemap-platform-pg#1_0 (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 5506928462584614070, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_Layer
-      value: 8
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
---- !u!4 &6968900775913674802 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-  m_PrefabInstance: {fileID: 7203654379232180427}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &8330998307197213706
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 5264580969144968116}
-    m_Modifications:
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 7.211
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.14341
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5506928462584614070, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-      propertyPath: m_Name
-      value: Tilemap-platform-pg#1_0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
---- !u!4 &8130019851026283763 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 238135702730399993, guid: 8c5083c0f07ae424c9d2f8cdeed9ed9d, type: 3}
-  m_PrefabInstance: {fileID: 8330998307197213706}
   m_PrefabAsset: {fileID: 0}
