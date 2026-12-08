@@ -1,28 +1,48 @@
+
 using UnityEngine;
 
 public class CoinPickup : MonoBehaviour
 {
     public AudioClip pickupSound;
+    public ScoreCounter LM;
 
     private bool didPickupAlready = false;
 
-    public ScoreCounter LM;
-
     private void Start()
     {
-        LM = GameObject.Find("Canvas").GetComponent<ScoreCounter>();
+        if (LM == null)
+        {
+            LM = FindFirstObjectByType<ScoreCounter>();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log("Coin touched by: " + other.name);
+
         if (other.CompareTag("Player") && !didPickupAlready)
         {
             didPickupAlready = true;
 
-            AudioSource.PlayClipAtPoint(pickupSound, transform.position);
-            // tell the canvas about this pickup
-            LM.numberOfCoins++;
-            LM.coinText.SetText("Coins: " + LM.numberOfCoins);
+            if (pickupSound != null)
+            {
+                AudioSource.PlayClipAtPoint(
+                    pickupSound, transform.position);
+            }
+
+            if (LM != null)
+            {
+                LM.numberOfCoins++;
+
+                if (LM.coinText != null)
+                {
+                    LM.coinText.SetText("Coins: " + LM.numberOfCoins);
+                }
+            }
+            else
+            {
+                Debug.LogWarning("ScoreCounter not found!");
+            }
 
             Destroy(gameObject);
         }
