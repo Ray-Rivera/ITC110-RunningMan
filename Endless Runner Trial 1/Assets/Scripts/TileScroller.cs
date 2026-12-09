@@ -3,7 +3,7 @@ using UnityEngine;
 public class TileScroller : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public CompositeCollider2D collider;
+    public new CompositeCollider2D collider;
     public Rigidbody2D rb;
     public float width;
     public float scrollSpeed = -6f;
