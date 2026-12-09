@@ -2,8 +2,7 @@ using UnityEngine;
 
 public class BackgroundScroller : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public BoxCollider2D collider;
+    public new BoxCollider2D collider;
     public Rigidbody2D rb;
     private float width;
     public float scrollSpeed = -6f;
@@ -12,14 +11,13 @@ public class BackgroundScroller : MonoBehaviour
         collider = GetComponent<BoxCollider2D>();
         rb = GetComponent<Rigidbody2D>();
 
-        width = collider.size.x;
+        width = collider.size.x * transform.localScale.x;
         collider.enabled = false;
 
         rb.linearVelocity = new Vector2(scrollSpeed, 0);
 
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (transform.position.x < -width)
