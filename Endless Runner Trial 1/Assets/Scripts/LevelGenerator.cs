@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class LevelGenerator : MonoBehaviour
 {
@@ -23,6 +24,10 @@ public class LevelGenerator : MonoBehaviour
 
     private void Update()
     {
+        if (player == null)
+        {
+            return;
+        }
         if (Vector3.Distance(player.position, lastEndPosition) < PLAYER_DISTANCE_SPAWN_LEVEL_PART)
         {
             //Spawn another level
