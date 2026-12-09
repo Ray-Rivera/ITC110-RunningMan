@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -5,10 +6,27 @@ public class PlayerCollision : MonoBehaviour
 {
     public AudioClip hitSound;
 
+    private bool isDead = false;
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.transform.tag == "Obstacle")
+        if (collision.transform.CompareTag("Obstacle") && !isDead)
         {
+            isDead = true;
+
+            // Save actual score, coins and survival time
+            ScoreCounter counter =
+                FindFirstObjectByType<ScoreCounter>();
+
+            if (counter != null)
+            {
+                counter.StopScoring();
+            }
+            else
+            {
+                Debug.LogWarning("ScoreCounter not found!");
+            }
+
             // Play collision sound
             if (hitSound != null)
             {
@@ -22,18 +40,12 @@ public class PlayerCollision : MonoBehaviour
                 Destroy(soundObject, hitSound.length);
             }
 
+            // Destroy player
             Destroy(gameObject);
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+
+            // Load Game Over scene
+            SceneManager.LoadScene(
+                SceneManager.GetActiveScene().buildIndex + 1);
         }
-    }
-
-    void Start()
-    {
-
-    }
-
-    void Update()
-    {
-
     }
 }

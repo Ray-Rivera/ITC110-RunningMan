@@ -1,9 +1,11 @@
+
 using UnityEngine;
-using TMPro; // Ensure you are using TextMeshPro for UI
+using TMPro;
 
 public class ScoreCounter : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI HighScore;
+
     public TextMeshProUGUI scoreText;
     public TextMeshProUGUI coinText;
 
@@ -11,6 +13,7 @@ public class ScoreCounter : MonoBehaviour
     public float pointsPerSecond = 100f;
 
     private float currentScore = 0f;
+    private float timeSurvived = 0f;
     private bool playerAlive = true;
 
     private void Start()
@@ -22,33 +25,59 @@ public class ScoreCounter : MonoBehaviour
     {
         if (playerAlive)
         {
-            // Time.deltaTime ensures consistent updates regardless of framerate
+            // Count survival time
+            timeSurvived += Time.deltaTime;
+
+            // Count actual score
             currentScore += pointsPerSecond * Time.deltaTime;
 
-            // Displays score as a whole number
-            scoreText.text = "Score: " + Mathf.FloorToInt(currentScore).ToString();
-            CheckHighScore();
+            if (scoreText != null)
+            {
+                scoreText.text = "Score: " +
+                    Mathf.FloorToInt(currentScore);
+            }
 
+            CheckHighScore();
         }
     }
 
     public void StopScoring()
     {
         playerAlive = false;
+
+        // Save actual game results
+        PlayerPrefs.SetInt("FinalScore",
+            Mathf.FloorToInt(currentScore));
+
+        PlayerPrefs.SetInt("CoinsCollected",
+            numberOfCoins);
+
+        PlayerPrefs.SetFloat("TimeSurvived",
+            timeSurvived);
+
+        CheckHighScore();
+
+        PlayerPrefs.Save();
     }
 
     void CheckHighScore()
     {
-        if (currentScore > PlayerPrefs.GetInt("HighScore", 0))
+        int score = Mathf.FloorToInt(currentScore);
+
+        if (score > PlayerPrefs.GetInt("HighScore", 0))
         {
-            PlayerPrefs.SetInt("HighScore", (int)currentScore);
+            PlayerPrefs.SetInt("HighScore", score);
+
             UpdateHighScoreText();
         }
-
     }
 
     void UpdateHighScoreText()
     {
-        HighScore.text = $"HighScore: {PlayerPrefs.GetInt("HighScore", 0)}";
+        if (HighScore != null)
+        {
+            HighScore.text = "HighScore: " +
+                PlayerPrefs.GetInt("HighScore", 0);
+        }
     }
 }

@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 4743949673861461192}
   - component: {fileID: 1383712754060851249}
   - component: {fileID: 3122199786678526469}
+  - component: {fileID: 5777799846396196558}
   m_Layer: 6
   m_Name: Player 1
   m_TagString: Player
@@ -212,7 +213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bc2dedea5e54524f8cb55cc92c2adb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  hitSound: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: 871de722442f73b4c8c260a315c6dbdf, type: 3}
 --- !u!114 &3122199786678526469
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -236,4 +237,21 @@ MonoBehaviour:
   groundDistance: 0.25
   jumpTime: 0.3
   runSpeed: 4
+  timeAlive: 0
+  acceleration: 0.05
+  jumpSound: {fileID: 0}
   crouchHeight: 0.5
+--- !u!114 &5777799846396196558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9126469441766304095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93742ad95820de64aa7b2f8edc95bbc2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Score2x
+  SC: {fileID: 0}
+  duration: 5

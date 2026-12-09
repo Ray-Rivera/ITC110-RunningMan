@@ -113,7 +113,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 6995218484752234081, guid: 85d7f43cb77ed594a9fc8bf597e8f743, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -234,7 +234,7 @@ Transform:
   m_GameObject: {fileID: 8544171619842524936}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12.47, y: -2.07, z: 0}
+  m_LocalPosition: {x: 12.47, y: -6.63, z: 0}
   m_LocalScale: {x: 29.848417, y: 0.91105, z: 1.0412}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -382,7 +382,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2623876925061838189, guid: 4d4b726db8690534e89ea243d3c422df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 15.2
+      value: 16.51
       objectReference: {fileID: 0}
     - target: {fileID: 2623876925061838189, guid: 4d4b726db8690534e89ea243d3c422df, type: 3}
       propertyPath: m_LocalPosition.y
